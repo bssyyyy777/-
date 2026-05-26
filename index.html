@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#faf6f2" />
+  <meta name="description" content="溯光肌 SUOLIGHT — 30秒 AI 肤质分析，为你定制温柔护肤方案" />
+  <title>溯光肌 SUOLIGHT · AI 护肤顾问</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Sans+SC:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="page-bg" aria-hidden="true"></div>
+
+  <nav class="nav">
+    <a class="nav__logo" href="#">
+      <span class="logo-emblem logo-emblem--nav" aria-hidden="true">
+        <svg viewBox="0 0 88 88" xmlns="http://www.w3.org/2000/svg" fill="none">
+          <circle cx="44" cy="44" r="40" stroke="currentColor" stroke-width="1.1"/>
+          <line x1="44" y1="10" x2="44" y2="78" stroke="currentColor" stroke-width="0.85"/>
+          <text x="30" y="52" fill="currentColor" font-family="'Playfair Display', Georgia, serif" font-size="26" font-weight="500" text-anchor="middle">S</text>
+          <text x="58" y="52" fill="currentColor" font-family="'Playfair Display', Georgia, serif" font-size="26" font-weight="500" text-anchor="middle">G</text>
+        </svg>
+      </span>
+      <span class="nav__logo-text">
+        <strong class="nav__logo-serif">溯光肌 <span class="nav__logo-desc">焕亮原生光感肌</span></strong>
+        <small class="nav__logo-en">Suguangji</small>
+      </span>
+    </a>
+    <a class="nav__cta" href="#upload">开始测肤</a>
+  </nav>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero reveal">
+      <p class="hero__eyebrow">AI Skin Advisor · Premium Care</p>
+      <h1 class="hero__title">
+        三十秒，读懂你的<br /><em>真实肤质</em>
+      </h1>
+      <p class="hero__subtitle">Discover Your Skin Potential</p>
+      <p class="hero__desc">
+        像一位温柔的护肤顾问，帮你看见肌肤真正需要什么——<br class="hide-mobile" />
+        不评判，只给予更贴心的护理方向。
+      </p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#upload">看看肌肤真正需要什么</a>
+        <a class="btn btn--ghost" href="#how-it-works">了解如何测肤</a>
+      </div>
+      <div class="hero__trust">
+        <span class="trust-pill">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          照片仅用于本次分析，不会被保存
+        </span>
+      </div>
+    </section>
+
+    <!-- Trust -->
+    <section class="trust-bar reveal" aria-label="平台信任保障">
+      <div class="trust-bar__item">
+        <span class="trust-bar__num">30s</span>
+        <span class="trust-bar__label">快速出报告</span>
+      </div>
+      <div class="trust-bar__divider" aria-hidden="true"></div>
+      <div class="trust-bar__item">
+        <span class="trust-bar__num">100%</span>
+        <span class="trust-bar__label">本地隐私分析</span>
+      </div>
+      <div class="trust-bar__divider" aria-hidden="true"></div>
+      <div class="trust-bar__item">
+        <span class="trust-bar__num">7+</span>
+        <span class="trust-bar__label">肤质维度解读</span>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section reveal" id="features">
+      <div class="section__head">
+        <p class="section__eyebrow">Why SUOLIGHT</p>
+        <h2 class="section__title">更懂女性的 AI 护肤顾问</h2>
+        <p class="section__desc">基于面部图像的多维肤质模型，从水分、油脂到毛孔与敏感，给你一份温柔而专业的肌况报告。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="feature-card__icon" aria-hidden="true">✦</div>
+          <h3>多维肤质画像</h3>
+          <p>从 T 区、面颊到眼周，分区解读你的肌肤状态，像专业护肤沙龙一样细致。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-card__icon" aria-hidden="true">◈</div>
+          <h3>智能护肤建议</h3>
+          <p>根据你的肤质类型与关注指标，生成温和、可执行的日常护理方向。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-card__icon" aria-hidden="true">♡</div>
+          <h3>隐私安心测肤</h3>
+          <p>照片仅在浏览器本地分析，不上传云端，你的美丽只属于你自己。</p>
+        </article>
+      </div>
+      <div class="science-note glass-card">
+        <h3 class="science-note__title">分析依据 · Analysis Method</h3>
+        <p>溯光肌采用基于面部图像的肤质评估模型，综合考量肤色均匀度、纹理细腻度、泛红程度、油光表现与色斑倾向等视觉特征，生成参考性护肤报告。算法持续优化，旨在为你提供更贴近日常护肤需求的解读。</p>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="section reveal" id="how-it-works">
+      <div class="section__head">
+        <p class="section__eyebrow">How It Works</p>
+        <h2 class="section__title">三步，遇见更了解自己的你</h2>
+      </div>
+      <ol class="steps">
+        <li class="step-card">
+          <span class="step-card__num">01</span>
+          <h3>上传一张自拍</h3>
+          <p>建议正面、自然光、素颜或淡妆，让 AI 更准确地读懂你的肌肤。</p>
+        </li>
+        <li class="step-card">
+          <span class="step-card__num">02</span>
+          <h3>等待温柔解读</h3>
+          <p>约 30 秒，系统将为你生成专属 Skin Report。</p>
+        </li>
+        <li class="step-card">
+          <span class="step-card__num">03</span>
+          <h3>获取护理方案</h3>
+          <p>查看分区分析与护肤建议，找到真正适合你的护理节奏。</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Upload & Analyze -->
+    <section class="section section--upload reveal" id="upload" aria-labelledby="uploadTitle">
+      <div class="section__head">
+        <p class="section__eyebrow">Skin Analysis</p>
+        <h2 id="uploadTitle" class="section__title">开启你的肌况之旅</h2>
+        <p class="section__desc">正面受光、清晰自拍，结果会更加准确</p>
+      </div>
+
+      <div class="upload-card glass-card">
+        <div
+          class="dropzone"
+          id="dropzone"
+          tabindex="0"
+          role="button"
+          aria-label="点击或拖拽上传面部照片"
+        >
+          <input
+            type="file"
+            id="fileInput"
+            accept="image/jpeg,image/png,image/webp,image/*"
+            capture="user"
+            hidden
+          />
+          <div class="dropzone__content" id="dropzoneContent">
+            <div class="dropzone__icon" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+                <rect x="3" y="3" width="18" height="18" rx="4"/>
+                <circle cx="8.5" cy="8.5" r="1.5"/>
+                <path d="M21 15l-5-5L5 21"/>
+              </svg>
+            </div>
+            <p class="dropzone__title">轻触上传，或拖入照片</p>
+            <p class="dropzone__hint">支持 JPG · PNG · WebP · 最大 10MB</p>
+            <span class="dropzone__mobile-hint">📱 手机可直接拍摄自拍</span>
+          </div>
+          <div class="dropzone__preview" id="previewWrap" hidden>
+            <img id="previewImg" alt="待分析的照片预览" />
+            <button type="button" class="dropzone__change" id="changeBtn">换一张照片</button>
+          </div>
+        </div>
+
+        <button type="button" class="btn btn--primary btn--full analyze-btn" id="analyzeBtn" disabled>
+          <span class="analyze-btn__text">看看我的肌肤真正需要什么</span>
+          <span class="analyze-btn__loader" hidden aria-hidden="true"></span>
+        </button>
+
+        <p class="upload-privacy">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          照片仅用于本次分析，不会被保存或上传
+        </p>
+      </div>
+    </section>
+
+    <!-- Results -->
+    <section class="section results" id="results" hidden aria-live="polite">
+      <div class="section__head">
+        <p class="section__eyebrow">Your Skin Report</p>
+        <h2 class="section__title">专属肌况报告</h2>
+        <p class="report-date" id="reportDate"></p>
+      </div>
+
+      <div class="score-card glass-card">
+        <div class="score-card__visual">
+          <div class="score-ring" id="scoreRing">
+            <svg viewBox="0 0 120 120" aria-hidden="true">
+              <circle class="score-ring__bg" cx="60" cy="60" r="52"/>
+              <circle class="score-ring__fill" id="scoreCircle" cx="60" cy="60" r="52"/>
+            </svg>
+            <div class="score-ring__value">
+              <span id="overallScore">—</span>
+              <small>Skin Score</small>
+            </div>
+          </div>
+          <div class="score-badge" id="scoreBadge">—</div>
+        </div>
+        <div class="score-meta">
+          <div class="score-meta__row">
+            <span class="score-meta__label">肤质类型</span>
+            <strong id="skinType">—</strong>
+          </div>
+          <div class="score-meta__row">
+            <span class="score-meta__label">肤龄估算</span>
+            <strong><span id="skinAge">—</span> 岁</strong>
+          </div>
+          <p class="score-meta__summary" id="summaryText"></p>
+        </div>
+      </div>
+
+      <h3 class="subsection-title">分区肌况 · Zone Analysis</h3>
+      <div class="zone-grid" id="zoneGrid"></div>
+
+      <h3 class="subsection-title">肤质维度 · Dimensions</h3>
+      <div class="metrics" id="metricsGrid"></div>
+
+      <h3 class="subsection-title">关注事项 · Focus Areas</h3>
+      <ul class="issues" id="issuesList"></ul>
+
+      <h3 class="subsection-title">护肤建议 · Care Routine</h3>
+      <ul class="tips" id="tipsList"></ul>
+
+      <div class="report-disclaimer glass-card">
+        <p><strong>温馨提示</strong> · 本分析仅提供护肤参考建议，不作为医疗诊断依据。如有严重或持续性皮肤问题，请咨询专业皮肤科医生。</p>
+      </div>
+    </section>
+
+    <!-- Preview mock -->
+    <section class="section reveal" id="preview-demo">
+      <div class="section__head">
+        <p class="section__eyebrow">Report Preview</p>
+        <h2 class="section__title">你将收到这样的肌况报告</h2>
+      </div>
+      <div class="preview-demo glass-card">
+        <div class="preview-demo__score">
+          <div class="preview-demo__ring">
+            <span>82</span>
+            <small>Skin Score</small>
+          </div>
+          <div>
+            <p class="preview-demo__type">混合性偏干 · Combination</p>
+            <p class="preview-demo__desc">整体状态良好，建议加强 T 区控油与两颊保湿，维持日常防晒习惯。</p>
+          </div>
+        </div>
+        <div class="preview-demo__bars">
+          <div class="preview-bar"><span>水分 Hydration</span><div class="preview-bar__track"><div class="preview-bar__fill" style="width:78%"></div></div><em>78</em></div>
+          <div class="preview-bar"><span>毛孔 Pores</span><div class="preview-bar__track"><div class="preview-bar__fill" style="width:71%"></div></div><em>71</em></div>
+          <div class="preview-bar"><span>均匀度 Evenness</span><div class="preview-bar__track"><div class="preview-bar__fill" style="width:85%"></div></div><em>85</em></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section reveal" id="testimonials">
+      <div class="section__head">
+        <p class="section__eyebrow">Real Stories</p>
+        <h2 class="section__title">她们这样说</h2>
+      </div>
+      <div class="testimonial-grid">
+        <blockquote class="testimonial-card">
+          <p>「报告很温柔，不会让人焦虑。分区分析帮我搞清楚了 T 区和脸颊该怎么分开护理。」</p>
+          <footer>
+            <span class="testimonial-card__avatar">L</span>
+            <div>
+              <cite>林小姐 · 28 岁</cite>
+              <span>混合性肌肤</span>
+            </div>
+          </footer>
+        </blockquote>
+        <blockquote class="testimonial-card">
+          <p>「界面高级感满满，像在用大牌护肤 APP。本地分析也让我对隐私很放心。」</p>
+          <footer>
+            <span class="testimonial-card__avatar">Y</span>
+            <div>
+              <cite>雅文 · 34 岁</cite>
+              <span>干性肌肤</span>
+            </div>
+          </footer>
+        </blockquote>
+        <blockquote class="testimonial-card">
+          <p>「护肤建议很实际，不是空泛的文案。30 秒出结果，通勤路上就能测一下。」</p>
+          <footer>
+            <span class="testimonial-card__avatar">M</span>
+            <div>
+              <cite>沐沐 · 25 岁</cite>
+              <span>油性缺水</span>
+            </div>
+          </footer>
+        </blockquote>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__brand">
+      <span class="logo-emblem logo-emblem--footer" aria-hidden="true">
+        <svg viewBox="0 0 120 132" xmlns="http://www.w3.org/2000/svg" fill="none">
+          <circle cx="60" cy="50" r="44" stroke="currentColor" stroke-width="1.1"/>
+          <line x1="60" y1="12" x2="60" y2="88" stroke="currentColor" stroke-width="0.85"/>
+          <text x="42" y="58" fill="currentColor" font-family="'Playfair Display', Georgia, serif" font-size="28" font-weight="500" text-anchor="middle">S</text>
+          <text x="78" y="58" fill="currentColor" font-family="'Playfair Display', Georgia, serif" font-size="28" font-weight="500" text-anchor="middle">G</text>
+          <text x="60" y="118" fill="currentColor" font-family="'Playfair Display', Georgia, serif" font-size="13" font-weight="400" text-anchor="middle" letter-spacing="0.14em">Suguangji</text>
+        </svg>
+      </span>
+      <div>
+        <strong class="nav__logo-serif">溯光肌 · 焕亮原生光感肌</strong>
+        <p class="nav__logo-en">Discover Your Skin Potential</p>
+      </div>
+    </div>
+    <p class="footer__tagline">温柔读懂肌肤，科学呵护美丽</p>
+    <div class="footer__legal">
+      <p>照片仅用于本次分析，不会被保存 · 本分析仅提供护肤参考，不作为医疗诊断依据</p>
+      <p class="footer__copy">© 2026 SUOLIGHT. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <canvas id="analysisCanvas" hidden></canvas>
+  <script src="app.js"></script>
+</body>
+</html>
